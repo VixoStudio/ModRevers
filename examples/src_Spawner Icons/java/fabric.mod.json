@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "spawnericons",
+  "version": "1.0.0",
+  "name": "Spawner Icons",
+  "description": "Shows the mob inside a spawner item as an icon (Spawned Eggs art); empty spawners get a question mark.",
+  "authors": ["kontr"],
+  "license": "MIT",
+  "icon": "assets/spawnericons/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.spawnericons.SpawnerIcons"]
+  },
+  "mixins": ["spawnericons.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "verdict": "FULL",
+  "verdict_ru": "ИСХОДНИКИ ПОЛНОСТЬЮ РАСШИФРОВАНЫ",
+  "score": 91,
+  "checks": [
+    {
+      "name": "Декомпиляция классов",
+      "value": "5 .java / 8 классов (62%)",
+      "status": "fail",
+      "weight": 0.35,
+      "score": 0.7352941176470589
+    },
+    {
+      "name": "Остались intermediary-имена",
+      "value": "0 вхождений",
+      "status": "ok",
+      "weight": 0.25,
+      "score": 1.0
+    },
+    {
+      "name": "Скремблированные имена классов",
+      "value": "0 классов",
+      "status": "ok",
+      "weight": 0.2,
+      "score": 1.0
+    },
+    {
+      "name": "Зашифрованные строки",
+      "value": "в исходниках 0 из 22 (0.0%)",
+      "status": "ok",
+      "weight": 0.15,
+      "score": 1.0
+    },
+    {
+      "name": "<unrepresentable> в коде",
+      "value": "нет",
+      "status": "ok",
+      "weight": 0.05,
+      "score": 1.0
+    }
+  ],
+  "security": [
+    {
+      "name": "Подпись jar",
+      "value": "не подписан",
+      "status": "warn"
+    },
+    {
+      "name": "Чувствительные API",
+      "value": "не найдены",
+      "status": "ok"
+    },
+    {
+      "name": "Целостность архива",
+      "value": "дубликатов классов: 0; вложенных jar: 0",
+      "status": "ok"
+    },
+    {
+      "name": "Версия байткода",
+      "value": "Java 21",
+      "status": "ok"
+    },
+    {
+      "name": "Сетевые адреса",
+      "value": "0 URL, 0 соцсети",
+      "status": "ok"
+    },
+    {
+      "name": "Native-библиотеки",
+      "value": "нет",
+      "status": "ok"
+    }
+  ],
+  "metrics": {
+    "files": 5,
+    "intermediary": 0,
+    "scrambled_classes": 0,
+    "literals": 22,
+    "enc_literals": 0,
+    "bytes": 6920,
+    "unrepresentable": 0
+  },
+  "deobf": {
+    "encrypted": 0,
+    "decoded": 0,
+    "scrambled": 0,
+    "decoys": 0
+  }
+}

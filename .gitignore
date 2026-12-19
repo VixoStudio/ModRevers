@@ -1,0 +1,22 @@
+# Локальные журналы — никогда не публикуются
+Errors.md
+NewsObnovlenie.md
+
+# Локальные сборки и мусор Python/дотнета
+__pycache__/
+*.py[cod]
+engine_src/dist/
+engine_src/build/
+src/ModRevers/bin/
+src/ModRevers/obj/
+*.sourcejar
+*.log
+
+# Встроенная JRE внутри сборки ОСТАЁТСЯ (нужна для запуска без установки Java).
+# Корневая runtime\jre — избыточная копия той же JRE, её не публикуем.
+/runtime/
+dist/ModRevers/ModReversOutput/
+
+# Внешние данные и junction-ссылки на VisualVault (не дублируются в репозиторий)
+tools/
+samples/
