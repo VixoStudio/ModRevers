@@ -20,3 +20,6 @@ dist/ModRevers/ModReversOutput/
 # Внешние данные и junction-ссылки на VisualVault (не дублируются в репозиторий)
 tools/
 samples/
+
+# Локальная ярлык на рабочий стол
+*.lnk
